@@ -233,7 +233,7 @@ Innates = RIVALRY,INTIMIDATE,DEFIANT
 Innates = THICKFAT,SEEDSOWER,SHEDSKIN
 #-------------------------------
 [BANETTEh]
-Innates = THICKFAT,SEEDSOWER,SHEDSKIN
+Innates = INFILTRATOR,CURSEDBODY,TOUGHCLAWS
 #-------------------------------
 [BRAIXENx]
 Innates = SOULHEART,WONDERSKIN,MAGICGUARD
@@ -339,3 +339,21 @@ Innates = INFILTRATOR,DEFIANT,PRESSURE
 #-------------------------------
 [BANETTEsg_2]
 Innates = INFILTRATOR,DEFIANT,ADAPTABILITY
+#-------------------------------
+[GLACEON_2]
+Innates = ICEBODY
+#-------------------------------
+[GARDEVOIRdnd]
+Innates = FRIENDGUARD,TRIAGE
+#-------------------------------
+[GARDEVOIRmgq]
+Innates = SNOWWARNING,REFRIGERATE
+#-------------------------------
+[NOIVERNdnd]
+Innates = SNIPER,INFILTRATOR
+#-------------------------------
+[MAWILEmgq]
+Innates = FILTER,ARENATRAP
+#-------------------------------
+[DELPHOX_2]
+Innates = MOLDBREAKER,TINTEDLENS

@@ -32559,7 +32559,7 @@ Category = Puppet
 Pokedex = This Pokémon roams about deep in the night seeking such negative emotions as grudges and envy. It retreats to its nest when the sun begins to rise.
 Generation = 3
 WildItemUncommon = SPELLTAG
-Evolutions = BANETTE,Level,37
+Evolutions = BANETTEh,Level,37
 CallRateSOS = 9
 RaidRanks = 1,2
 #-------------------------------
