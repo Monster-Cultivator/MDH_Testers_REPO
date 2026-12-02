@@ -357,3 +357,6 @@ Innates = FILTER,ARENATRAP
 #-------------------------------
 [DELPHOX_2]
 Innates = MOLDBREAKER,TINTEDLENS
+#-------------------------------
+[LUXRAYgs]
+Innates = GALVANIZE,GUTS
