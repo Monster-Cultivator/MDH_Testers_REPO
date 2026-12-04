@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "gameRoot": "C:\\Users\\Mfalme\\Desktop\\MDH_Testers_REPO",
+  "activeMinutes": 24,
+  "tilesPlaced": 8,
+  "undoCount": 4,
+  "redoCount": 0,
+  "mapsCreated": 0,
+  "mapsSaved": 0,
+  "mapEdits": {
+    "91": 2,
+    "92": 3,
+    "375": 3
+  },
+  "sessionCount": 3,
+  "firstOpened": "2026-12-04T00:16:54.695Z",
+  "lastSaved": "2026-12-04T04:06:41.160Z",
+  "custom": {}
+}

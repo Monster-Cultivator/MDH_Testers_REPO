@@ -28754,7 +28754,7 @@ Shape = BipedalTail
 Kind = Fox
 Pokedex = When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.
 Generation = 6
-Evolutions = DELPHOX_1,Level,36,BRAIXEN_2,Item,PANDEMONICDRIP,DELPHOX_2,Item,MAGUSGARB
+Evolutions = DELPHOX_1,Level,36,BRAIXEN_2,Item,PANDEMONICDRIP,DELPHOX_2,Item,MAGUSGARB,DELPHOXmgq,Item,TYRANTSCYTHE
 RaidRanks = 3,4,5
 #-------------------------------
 [EEVEE_1]
@@ -28781,7 +28781,7 @@ Habitat = Urban
 Kind = Evolution
 Pokedex = Thanks to its unstable genetic makeup, this special Pokémon conceals many different possible evolutions.
 Generation = 1
-Evolutions = VAPOREON_1,Item,WATERSTONE,VAPOREON_2,Item,HARP,GLACEON_2,Item,WINTERDRIP,JOLTEON_1,Item,THUNDERSTONE,FLAREON_1,Item,FIRESTONE,ESPEON_1,Item,DAWNSTONE,UMBREON_1,Item,DUSKSTONE,GLACEON_1,Item,ICESTONE,SYLVEON_1,Item,SHINYSTONE,DRACEON_1,Item,DRAGONSCALE,UMBREONsh,ItemNight,SUKEBANSWAG,UMBREONshD,ItemDay,SUKEBANSWAG,VAPOREONmgq,Item,MIZUHAARMOR
+Evolutions = VAPOREON_1,Item,WATERSTONE,VAPOREON_2,Item,HARP,GLACEON_2,Item,WINTERDRIP,JOLTEON_1,Item,THUNDERSTONE,FLAREON_1,Item,FIRESTONE,ESPEON_1,Item,DAWNSTONE,UMBREON_1,Item,DUSKSTONE,GLACEON_1,Item,ICESTONE,SYLVEON_1,Item,SHINYSTONE,DRACEON_1,Item,DRAGONSCALE,UMBREONsh,ItemNight,SUKEBANSWAG,UMBREONshD,ItemDay,SUKEBANSWAG,VAPOREONmgq,Item,MIZUHAARMOR,ESPEONnin,Item,ESPIONAGETOOLS
 RaidRanks = 3,4,5
 #-------------------------------
 [JOLTEON_1]
@@ -31440,7 +31440,7 @@ Habitat = Grassland
 Category = Spark
 Pokedex = Its claws loose electricity with enough amperage to cause fainting. They live in small groups.
 Generation = 4
-Evolutions = LUXRAY_1,Level,30
+Evolutions = LUXRAY_1,Level,30,LUXRAYgs,Item,GRIMSKULL
 CallRateSOS = 6
 RaidRanks = 3,4,5
 #-------------------------------
