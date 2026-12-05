@@ -73,6 +73,9 @@ Innates = SHARPNESS
 [ESPEON_1]
 Innates = PSYCHICSURGE
 #-------------------------------
+[ESPEONnin]
+Innates = REGENERATOR,INFILTRATOR
+#-------------------------------
 [UMBREON_1]
 Innates = WONDERSKIN
 #-------------------------------
