@@ -363,3 +363,9 @@ Innates = MOLDBREAKER,TINTEDLENS
 #-------------------------------
 [LUXRAYgs]
 Innates = GALVANIZE,GUTS
+#-------------------------------
+[DELPHOXmgq]
+Innates = COMPETITIVE,BERSERK
+#-------------------------------
+[VAPOREONmgq]
+Innates = INFILTRATOR,DEFIANT
