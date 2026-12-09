@@ -226,6 +226,9 @@ Innates = SUPERLUCK,OPPORTUNIST
 [LAPRASh]
 Innates = REGENERATOR,UNAWARE
 #-------------------------------
+[LAPRASum]
+Innates = SELFSUFFICIENT,FRIENDGUARD
+#-------------------------------
 [HOUNDOOMh_1]
 Innates = RIVALRY,INTIMIDATE,DEFIANT
 #-------------------------------

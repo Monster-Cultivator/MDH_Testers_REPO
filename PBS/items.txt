@@ -7561,6 +7561,17 @@ FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
 Description = A set of tools used by a spy who can read minds. It makes certain species of Pokémon evolve!
 #-------------------------------
+[MURMURINGSTREAM]
+Name = Murmuring Stream
+NamePlural = Murmuring Streams
+Pocket = 1
+Price = 10000
+SellPrice = 750
+BPPrice = 5
+FieldUse = OnPokemon
+Flags = EvolutionStone,Fling_30
+Description = A lucky charm for a gentle stayer. It makes certain species of Pokémon evolve!
+#-------------------------------
 # CULTIVATION MEGA STONES
 #-------------------------------
 [HONCHNITE]
