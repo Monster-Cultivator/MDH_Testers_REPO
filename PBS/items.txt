@@ -7339,7 +7339,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A skull favored by a certain hybrid Pokemon.
+Description = A skull favored by hybrid Vulpix and Luxio. Evolves either one.
 #-------------------------------
 [SUKEBANSWAG]
 Name = Sukeban Swag
@@ -7350,7 +7350,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A bit of Swag favored by a certain hybrid Pokemon.
+Description = A bit of swag that evolves hybrid Eevee. The result depends on the time of day.
 #-------------------------------
 [LINKCABLE]
 Name = Link Cable
@@ -7372,7 +7372,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = The outfit worn by the STRONGEST that makes certain species of Pokémon evolve!
+Description = The outfit worn by the STRONGEST! Evolves hybrid Kirlia.
 #-------------------------------
 [BIGFAIRYDRESS]
 Name = Big Fairy Dress
@@ -7383,7 +7383,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = The outfit worn by the STRONGEST that makes certain species of Pokémon evolve!
+Description = The outfit worn by the STRONGEST! Evolves hybrid Cottonee.
 #-------------------------------
 [PANDEMONICDRIP]
 Name = Pandemonic Drip
@@ -7394,7 +7394,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = The outfit worn by the Goddess of Hell! It makes certain species of Pokémon evolve!
+Description = The outfit worn by the Goddess of Hell! Evolves hybrid Braixen.
 #-------------------------------
 [TYRANTSCYTHE]
 Name = Tyrant Scythe
@@ -7405,7 +7405,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A Scythe who's oxner govern black masses! It makes certain species of Pokémon evolve!
+Description = A scythe whose owner governs black masses! Evolves hybrid Braixen.
 #-------------------------------
 [MIMICGOLD]
 Name = Mimic Gold
@@ -7416,7 +7416,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A strange golden coin. It makes certain species of Pokémon evolve!
+Description = A strange golden coin. Evolves hybrid Mawile.
 #-------------------------------
 [FROZENHEART]
 Name = Frozen Heart
@@ -7427,7 +7427,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A soul chilled by a ghostly frost. It makes certain species of Pokémon evolve!
+Description = A soul chilled by a ghostly frost. Evolves hybrid Kirlia.
 #-------------------------------
 [MIZUHAARMOR]
 Name = Mizuha Armor
@@ -7438,7 +7438,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = Armor woven with flowing scales and pale mist. It makes certain species of Pokémon evolve!
+Description = Armor woven with flowing scales and pale mist. Evolves hybrid Eevee.
 #-------------------------------
 [DHAMPIRRAPIER]
 Name = Dhampir Rapier
@@ -7449,7 +7449,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A weapon for hybrid bloodsuckers! It makes certain species of Pokémon evolve!
+Description = A weapon for hybrid bloodsuckers! Evolves hybrid Noibat.
 #-------------------------------
 [WINTERDRIP]
 Name = Winter Drip
@@ -7460,7 +7460,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = An outfit filled with winter cheer. It makes certain species of Pokémon evolve!
+Description = An outfit filled with winter cheer. Evolves hybrid Eevee.
 #-------------------------------
 [ANCIENTDRESS]
 Name = Ancient Dress
@@ -7471,7 +7471,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A dress worn while dancing to Numel by Numel! It makes certain species of Pokémon evolve!
+Description = A dress worn while dancing to Numel by Numel! Evolves hybrid Floragato.
 #-------------------------------
 [SAVAGEAXE]
 Name = Savage Axe
@@ -7482,7 +7482,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = An axe said to lower the intelligence of the wielder. It makes certain species of Pokémon evolve!
+Description = An axe said to dull its wielder’s mind. Evolves hybrid Mawile.
 #-------------------------------
 [OATHSIGN]
 Name = Oath Sign
@@ -7493,7 +7493,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A small trinket filled with love! It makes certain species of Pokémon evolve!
+Description = A small trinket filled with love! Evolves hybrid Vulpix.
 #-------------------------------
 [HARP]
 Name = Harp
@@ -7504,7 +7504,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A musical tool of mass seduction! It makes certain species of Pokémon evolve!
+Description = A musical tool of mass seduction! Evolves hybrid Eevee.
 #-------------------------------
 [MAGUSGARB]
 Name = Magus Garb
@@ -7515,7 +7515,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = Outfit worn by one who hunted the Abyss Lord. It makes certain species of Pokémon evolve!
+Description = An outfit worn by one who hunted the Abyss Lord. Evolves hybrid Braixen.
 #-------------------------------
 [SACREDVEIL]
 Name = Sacred Veil
@@ -7526,7 +7526,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A headdress that doubles as a spellcasting focus! It makes certain species of Pokémon evolve!
+Description = A headdress that doubles as a spellcasting focus! Evolves hybrid Kirlia.
 #-------------------------------
 [ASSASSINATIONCREED]
 Name = Assassination Creed
@@ -7537,7 +7537,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = An old manuscript encypted in Thieves' Cant! It makes certain species of Pokémon evolve!
+Description = An old manuscript encrypted in Thieves’ Cant! Evolves hybrid Noibat.
 #-------------------------------
 [CRIMSONEYEPATCH]
 Name = Crimson Eyepatch
@@ -7548,7 +7548,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A crimson eyepatch worn by a mage who only ever needed one spell. It makes certain species of Pokémon evolve!
+Description = A crimson eyepatch worn by a mage who only needed one spell. Evolves hybrid Fennekin.
 #-------------------------------
 [ESPIONAGETOOLS]
 Name = ESPionage Tools
@@ -7559,7 +7559,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A set of tools used by a spy who can read minds. It makes certain species of Pokémon evolve!
+Description = A set of tools used by a spy who can read minds. Evolves hybrid Eevee.
 #-------------------------------
 [MURMURINGSTREAM]
 Name = Murmuring Stream
@@ -7570,7 +7570,7 @@ SellPrice = 750
 BPPrice = 5
 FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
-Description = A lucky charm for a gentle stayer. It makes certain species of Pokémon evolve!
+Description = A lucky charm for a gentle stayer. Evolves hybrid Lapras.
 #-------------------------------
 # CULTIVATION MEGA STONES
 #-------------------------------
