@@ -3202,3 +3202,40 @@ HiddenAbilities = CURSEDBODY
 FormName = Unraveling Grudge
 Abilities = CURSEDBODY
 HiddenAbilities = CURSEDBODY
+#-------------------------------
+[PIKACHU,2]
+FormName = Cosplay Pikachu
+Generation = 3
+CallRateSOS = 0
+EggGroups = Undiscovered
+#-------------------------------
+[PIKACHU,3]
+FormName = Pikachu Belle
+Generation = 3
+CallRateSOS = 0
+EggGroups = Undiscovered
+#-------------------------------
+[PIKACHU,4]
+FormName = Pikachu Libre
+Generation = 3
+CallRateSOS = 0
+EggGroups = Undiscovered
+#-------------------------------
+[PIKACHU,5]
+FormName = Pikachu, Ph.D.
+Generation = 3
+CallRateSOS = 0
+EggGroups = Undiscovered
+#-------------------------------
+[PIKACHU,6]
+FormName = Pikachu Pop Star
+Generation = 3
+CallRateSOS = 0
+EggGroups = Undiscovered
+#-------------------------------
+[PIKACHU,7]
+FormName = Pikachu Rock Star
+Generation = 3
+CallRateSOS = 0
+EggGroups = Undiscovered
+#-------------------------------
