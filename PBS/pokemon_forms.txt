@@ -3208,34 +3208,40 @@ FormName = Cosplay Pikachu
 Generation = 3
 CallRateSOS = 0
 EggGroups = Undiscovered
+Evolutions = RAICHU,None,
 #-------------------------------
 [PIKACHU,3]
 FormName = Pikachu Belle
 Generation = 3
 CallRateSOS = 0
 EggGroups = Undiscovered
+Evolutions = RAICHU,None,
 #-------------------------------
 [PIKACHU,4]
 FormName = Pikachu Libre
 Generation = 3
 CallRateSOS = 0
 EggGroups = Undiscovered
+Evolutions = RAICHU,None,
 #-------------------------------
 [PIKACHU,5]
 FormName = Pikachu, Ph.D.
 Generation = 3
 CallRateSOS = 0
 EggGroups = Undiscovered
+Evolutions = RAICHU,None,
 #-------------------------------
 [PIKACHU,6]
 FormName = Pikachu Pop Star
 Generation = 3
 CallRateSOS = 0
 EggGroups = Undiscovered
+Evolutions = RAICHU,None,
 #-------------------------------
 [PIKACHU,7]
 FormName = Pikachu Rock Star
 Generation = 3
 CallRateSOS = 0
 EggGroups = Undiscovered
+Evolutions = RAICHU,None,
 #-------------------------------
