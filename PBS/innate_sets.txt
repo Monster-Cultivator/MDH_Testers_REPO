@@ -106,6 +106,9 @@ Innates = FATALPRECISION
 [NINETALES_4]
 Innates = MOLDBREAKER
 #-------------------------------
+[NINETALESny]
+Innates = EXFLAMEBODY,EXSUPERLUCK
+#-------------------------------
 [HOUNDOOMx]
 Innates = SCORCHINGFANGS,MOXIE,MAGICGUARD
 #-------------------------------

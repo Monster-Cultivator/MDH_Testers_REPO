@@ -10661,3 +10661,23 @@ FrontSprite = 0,13
 ShadowX = 0
 ShadowSize = 2
 DmaxFrontSprite = 0,0
+#-------------------------------
+[NINETALESny]
+BackSprite = -9,38
+FrontSprite = 0,7
+ShadowX = 0
+ShadowSize = 2
+DmaxBackSprite = 0,0
+DmaxFrontSprite = 0,0
+#-------------------------------
+[DEINOh]
+BackSprite = 0,0
+FrontSprite = 0,0
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[ESPEONnin]
+BackSprite = 0,0
+FrontSprite = 0,0
+ShadowX = 0
+ShadowSize = 2

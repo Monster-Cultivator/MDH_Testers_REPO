@@ -612,3 +612,25 @@ Battle::AbilityEffects::OnEndOfUsingMove.add(:DANCEFEVER,
     battle.pbHideAbilitySplash(user)
   }
 )
+
+#===============================================================================
+# EX Super Luck
+# Reveals the held items of opposing Pokemon when the user enters battle.
+# Wild held-item odds are handled in Overworld_WildEncounters.
+#===============================================================================
+Battle::AbilityEffects::OnSwitchIn.add(:EXSUPERLUCK,
+  proc { |ability, battler, battle, switch_in|
+    next if !battler.pbOwnedByPlayer?
+    foes = battle.allOtherSideBattlers(battler.index)
+    next if foes.empty?
+    battle.pbShowAbilitySplash(battler)
+    foes.each do |foe|
+      if foe.item
+        battle.pbDisplay(_INTL("{1}'s held item: {2}!", foe.pbThis, foe.itemName))
+      else
+        battle.pbDisplay(_INTL("{1} isn't holding an item.", foe.pbThis))
+      end
+    end
+    battle.pbHideAbilitySplash(battler)
+  }
+)

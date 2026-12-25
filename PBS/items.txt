@@ -7572,6 +7572,17 @@ FieldUse = OnPokemon
 Flags = EvolutionStone,Fling_30
 Description = A lucky charm for a gentle stayer. Evolves hybrid Lapras.
 #-------------------------------
+[NEWYEARSGIFT]
+Name = New Year's Gift
+NamePlural = New Year's Gifts
+Pocket = 1
+Price = 10000
+SellPrice = 750
+BPPrice = 5
+FieldUse = OnPokemon
+Flags = EvolutionStone,Fling_30
+Description = A gift celebrating the new year. Evolves hybrid Vulpix.
+#-------------------------------
 # CULTIVATION MEGA STONES
 #-------------------------------
 [HONCHNITE]

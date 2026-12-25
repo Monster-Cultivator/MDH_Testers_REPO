@@ -1347,3 +1347,7 @@ Description = KOs with recharge moves skip the recharge turn and raise Attack an
 [DANCEFEVER]
 Name = Dance Fever
 Description = Powers up damaging dance moves by 20%. Dance moves may also confuse an opposing Pokémon.
+#-------------------------------
+[EXSUPERLUCK]
+Name = EX Super Luck
+Description = Boosts wild held-item odds when leading and reveals foes' held items.
