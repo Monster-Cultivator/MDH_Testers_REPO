@@ -795,6 +795,7 @@ MapSize = 1,111
 [152]   # Seashore House
 Name = Seashore House
 ShowArea = true
+SnapEdges = true
 MapPosition = 0,9,14
 BattleBack = Beachhouse
 TrainerBattleBGM = Trainer Battle.mp3
@@ -1671,6 +1672,9 @@ WildBattleBGM = Wild Pokémon Battle
 #-------------------------------
 [375]   # Fortree City
 Name = Fortree City
+Outdoor = true
+ShowArea = true
+Bicycle = true
 MapPosition = 0,13,2
 #-------------------------------
 [376]   # Lilycove City
